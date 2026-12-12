@@ -6,7 +6,7 @@ article voting, soft host ACL, SSR aggregates, and Cloudflare-friendly behaviour
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.0-orange)
+![Release](https://img.shields.io/badge/Version-1.1.1-orange)
 ![License](https://img.shields.io/badge/License-GPLv2%2B-red)
 
 ---
@@ -33,23 +33,24 @@ and does not hard-depend on Article Tools or DevArt Comments.
 
 ---
 
-## Version 1.1.0
+## Version 1.1.1
 
-DevArt Rating **1.1.0** is the first public release.
+DevArt Rating **1.1.1** expands packaging and hardens frontend language loading
+and session recovery on top of the first public **1.1.0** line.
 
 ### Highlights
 
-- Star ratings (fixed 1–5) for `com_content` articles
-- Registered voting, guest email OTP, optional anonymous article path
-  (PoW / reCAPTCHA v2 / Turnstile; default Off)
-- Soft host enable flags for Events / Business / Video / Documents / Gallery /
-  Shop (`enable_*` default Off; greyed when the host component is missing)
-- Appearance themes and 14 display templates; SSR aggregate snapshots
-- Admin Dashboard, Aggregates, Votes, Settings, Tools
-- Privacy export/erase, cleanup task, top-rated site module
-- Packaged languages: `en-GB`, `el-GR`, `fr-FR`, `de-DE`, `es-ES`, `it-IT`,
-  `pt-BR`
-- Joomla update server + changelog wired to this repository
+- Packaged languages expanded to **15** (parity with other DevArt apps):
+  `en-GB`, `el-GR`, `fr-FR`, `de-DE`, `es-ES`, `it-IT`, `pt-BR`, `cs-CZ`,
+  `nl-NL`, `pl-PL`, `ru-RU`, `uk-UA`, `ja-JP`, `tr-TR`, `zh-CN`
+- Settings → Delivery / cache: plain-language note that switches with Aggregate
+  delivery (`ssr_snapshot` vs `shell_json`)
+- Site language INI parse fixes for the eight new packs (`OTP_MAIL_BODY` single
+  line with literal `\n`); `validate.php` guards against unparsable `.ini` files
+- `site.js`: one fetch redirect retry for all POST tasks on expired session
+  (`Session::checkToken`), matching 1.0.47; no retry on `!ok` / non-JSON
+- Continues 1.1.0 product surface: article stars, guest OTP, optional anonymous
+  voting, soft hosts, themes/templates, admin Tools, top-rated module
 
 ### Requirements
 
@@ -58,9 +59,8 @@ DevArt Rating **1.1.0** is the first public release.
 
 ### Safe update
 
-First public release. Install or update using the full `pkg_devartrating`
-package only. Safe install on a new site, or update from late `1.0.x`
-development builds.
+Install or update using the full `pkg_devartrating` package only. Safe update
+from **1.1.0** (and late `1.0.x` development builds).
 
 ---
 
@@ -78,7 +78,7 @@ No Joomla 3/4/5 or PHP 8.2-and-below compatibility.
 
 1. Download:
 
-   `pkg_devartrating_v1.1.0.zip`
+   `pkg_devartrating_v1.1.1.zip`
 
 2. Open Joomla administrator.
 
@@ -125,7 +125,7 @@ page-cache TTL). Prefer that mode for Cloudflare / Full Page Cache sites.
 
 Latest release:
 
-`pkg_devartrating_v1.1.0.zip`
+`pkg_devartrating_v1.1.1.zip`
 
 GitHub releases:
 
@@ -133,11 +133,11 @@ https://github.com/devartgr/joomla-devart-rating/releases
 
 Direct download:
 
-https://github.com/devartgr/joomla-devart-rating/releases/download/v1.1.0/pkg_devartrating_v1.1.0.zip
+https://github.com/devartgr/joomla-devart-rating/releases/download/v1.1.1/pkg_devartrating_v1.1.1.zip
 
 SHA-256:
 
-`832b92374bd56844b112d260dcbd1bb8a5b8a6b8a7b412accb13cbc70e54f53c`
+`98f1e7e6f7586c5a67b666ce46780112bd3726f6c04cdae483a5bd77ffa247a0`
 
 ---
 
