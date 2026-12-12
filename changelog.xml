@@ -3,21 +3,20 @@
     <changelog>
         <element>pkg_devartrating</element>
         <type>package</type>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <fix>
-            <item>First public release for Joomla 6 / PHP 8.3+</item>
-            <item>Star ratings (1–5) for articles replacing native Joomla vote</item>
-            <item>Guest email OTP, registered voting, optional anonymous article path with captcha</item>
-            <item>Soft host enable flags for Events, Business, Video, Documents, Gallery, Shop</item>
-            <item>Appearance themes and 14 display templates; SSR aggregate snapshots</item>
-            <item>Admin Dashboard, Aggregates, Votes, Settings, Tools</item>
-            <item>Privacy export/erase, cleanup task, top-rated site module</item>
-            <item>Packaged languages: en-GB, el-GR, fr-FR, de-DE, es-ES, it-IT, pt-BR</item>
+            <item>Expanded packaged languages from 7 to 15 (parity with other DevArt apps)</item>
+            <item>Added: cs-CZ, nl-NL, pl-PL, ru-RU, uk-UA, ja-JP, tr-TR, zh-CN</item>
+            <item>Full language coverage across package, component, module, and all plugins</item>
+            <item>Delivery/cache Settings note explains page cache behaviour for the selected aggregate delivery mode</item>
+            <item>Fixed site language INI parse for the eight new languages (OTP mail body single-line with literal \n)</item>
+            <item>One fetch redirect retry for all POST tasks on expired session (Session::checkToken), matching 1.0.47; no retry on !ok/non-JSON</item>
+            <item>validate.php requires every .ini to pass parse_ini_file(INI_SCANNER_RAW) with en-GB key/placeholder parity</item>
         </fix>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartrating package only</item>
-            <item>First public release — safe install on a new site, or update from late 1.0.x development builds</item>
+            <item>No schema changes — empty update SQL marker 1.1.1.sql</item>
         </note>
     </changelog>
 </changelogs>
