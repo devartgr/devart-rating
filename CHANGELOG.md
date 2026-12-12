@@ -6,6 +6,29 @@ Product change history for this repository.
 
 - (none)
 
+## 1.1.1 — 2026-12-12
+
+### Product
+
+- Expanded packaged languages from 7 to 15 (parity with other DevArt apps)
+- Added: cs-CZ, nl-NL, pl-PL, ru-RU, uk-UA, ja-JP, tr-TR, zh-CN
+- Full coverage across package, component (`admin` + `site`),
+  `mod_devartrating_top`, and all five plugins
+- Settings → Delivery / cache: plain-language cache explanation note that
+  switches with Aggregate delivery (`ssr_snapshot` vs `shell_json`)
+- Fixed site `com_devartrating.ini` for the eight new languages:
+  `COM_DEVARTRATING_OTP_MAIL_BODY` is one line with literal `\n`
+  (Joomla `parse_ini_file` / `INI_SCANNER_RAW`)
+- `site.js`: one fetch redirect retry for **all** POST tasks when the session
+  expired (`Session::checkToken` redirects before the controller runs), matching
+  1.0.47; no retry on `!ok` / non-JSON; `invalid_token` retry unchanged
+
+### Packaging / tooling
+
+- `scripts/validate.php` rejects unparsable `.ini` files and en-GB key /
+  placeholder mismatches
+- Empty update SQL marker `1.1.1.sql` (no schema delta)
+
 ## 1.1.0 — 2026-12-12
 
 First public release for Joomla 6 / PHP 8.3+.
