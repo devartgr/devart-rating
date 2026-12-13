@@ -4,7 +4,24 @@ Product change history for this repository.
 
 ## Unreleased
 
-- (none)
+- Planned: Settings ID filter mode **include** (inverse of current exclude
+  lists) so Rating appears only on selected article / host item IDs
+
+## 1.1.3 — 2026-12-13
+
+### Product
+
+- Administrator Dashboard: GitHub / JED / Demo hubs and support note
+  (same pattern as DevArt Support)
+
+### Packaging
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every
+  inner extension ZIP
+- GitHub repository renamed to `devartgr/devart-rating` — update server,
+  changelog, and info URLs updated
+- Empty update SQL marker `1.1.3.sql` (no schema delta)
 
 ## 1.1.2 — 2026-12-13
 
