@@ -3,19 +3,17 @@
     <changelog>
         <element>pkg_devartrating</element>
         <type>package</type>
-        <version>1.1.2</version>
-        <fix>
-            <item>OTP digit inputs resist theme rules that force input{display:block;width:100%} (horizontal code entry)</item>
-            <item>Enter in OTP email/code fields no longer submits a parent form (page reload dropped visitors back to Send)</item>
-            <item>Preserve Verify UI after Send when visitor re-clicks stars or guest path choice would otherwise reset the panel</item>
-            <item>OTP Send success advances to Verify based on OTP attempt lifecycle, not captcha-attempt alone</item>
-            <item>verifyOtp single-flight: disable Verify + aria-busy through otpVerify and follow-up vote (finally clears busy; Cancel clears immediately)</item>
-            <item>Keep OTP panel open during Verify + follow-up vote with Verifying… status and spinner (no blank wait)</item>
-        </fix>
+        <version>1.1.3</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devartgr/devart-rating — update server, changelog, and info URLs updated</item>
+            <item>Administrator Dashboard: GitHub / JED / Demo hubs plus project support note (parity with DevArt Support)</item>
+        </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartrating package only</item>
-            <item>No schema changes — empty update SQL marker 1.1.2.sql</item>
+            <item>No schema changes — empty update SQL marker 1.1.3.sql</item>
         </note>
     </changelog>
 </changelogs>
