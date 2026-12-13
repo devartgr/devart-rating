@@ -3,20 +3,19 @@
     <changelog>
         <element>pkg_devartrating</element>
         <type>package</type>
-        <version>1.1.1</version>
+        <version>1.1.2</version>
         <fix>
-            <item>Expanded packaged languages from 7 to 15 (parity with other DevArt apps)</item>
-            <item>Added: cs-CZ, nl-NL, pl-PL, ru-RU, uk-UA, ja-JP, tr-TR, zh-CN</item>
-            <item>Full language coverage across package, component, module, and all plugins</item>
-            <item>Delivery/cache Settings note explains page cache behaviour for the selected aggregate delivery mode</item>
-            <item>Fixed site language INI parse for the eight new languages (OTP mail body single-line with literal \n)</item>
-            <item>One fetch redirect retry for all POST tasks on expired session (Session::checkToken), matching 1.0.47; no retry on !ok/non-JSON</item>
-            <item>validate.php requires every .ini to pass parse_ini_file(INI_SCANNER_RAW) with en-GB key/placeholder parity</item>
+            <item>OTP digit inputs resist theme rules that force input{display:block;width:100%} (horizontal code entry)</item>
+            <item>Enter in OTP email/code fields no longer submits a parent form (page reload dropped visitors back to Send)</item>
+            <item>Preserve Verify UI after Send when visitor re-clicks stars or guest path choice would otherwise reset the panel</item>
+            <item>OTP Send success advances to Verify based on OTP attempt lifecycle, not captcha-attempt alone</item>
+            <item>verifyOtp single-flight: disable Verify + aria-busy through otpVerify and follow-up vote (finally clears busy; Cancel clears immediately)</item>
+            <item>Keep OTP panel open during Verify + follow-up vote with Verifying… status and spinner (no blank wait)</item>
         </fix>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartrating package only</item>
-            <item>No schema changes — empty update SQL marker 1.1.1.sql</item>
+            <item>No schema changes — empty update SQL marker 1.1.2.sql</item>
         </note>
     </changelog>
 </changelogs>
