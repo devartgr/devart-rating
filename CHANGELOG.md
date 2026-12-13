@@ -6,6 +6,30 @@ Product change history for this repository.
 
 - (none)
 
+## 1.1.2 — 2026-12-13
+
+### Product
+
+- OTP digit CSS resists theme overrides (`input { display:block; width:100% }`)
+  so the six code boxes stay in one horizontal row
+- Enter inside OTP email/digit fields no longer submits a parent article/search
+  form (reload was dropping visitors back to the Send step after the mail arrived)
+- Keep Verify UI when the visitor re-clicks stars while a code is already pending
+  (guest path choice must not call `showOtp(false)` mid-verify)
+- OTP Send success advances to Verify using the OTP attempt lifecycle, not
+  captcha-attempt alone (email may already have been sent)
+- `verifyOtp` is single-flight: ignore further Verify clicks while running,
+  disable the Verify button with `aria-busy` through otpVerify + follow-up vote
+  (`finally` clears busy; `showOtp(false)` does not), and Cancel clears busy
+  immediately (avoids a used-code false failure)
+- During Verify + follow-up vote: keep the OTP panel open, show existing
+  “Verifying…” status (`data-msg-pow`), and a CSS spinner on the Verify button
+  so the two-request wait is not a blank gap
+
+### Packaging
+
+- Empty update SQL marker `1.1.2.sql` (no schema delta)
+
 ## 1.1.1 — 2026-12-12
 
 ### Product
