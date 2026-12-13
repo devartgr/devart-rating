@@ -6,7 +6,7 @@ article voting, soft host ACL, SSR aggregates, and Cloudflare-friendly behaviour
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.1-orange)
+![Release](https://img.shields.io/badge/Version-1.1.2-orange)
 ![License](https://img.shields.io/badge/License-GPLv2%2B-red)
 
 ---
@@ -33,24 +33,22 @@ and does not hard-depend on Article Tools or DevArt Comments.
 
 ---
 
-## Version 1.1.1
+## Version 1.1.2
 
-DevArt Rating **1.1.1** expands packaging and hardens frontend language loading
-and session recovery on top of the first public **1.1.0** line.
+DevArt Rating **1.1.2** hardens the guest email OTP UI on themes that force
+full-width inputs, and makes Verify/vote wait states safe and visible.
 
 ### Highlights
 
-- Packaged languages expanded to **15** (parity with other DevArt apps):
-  `en-GB`, `el-GR`, `fr-FR`, `de-DE`, `es-ES`, `it-IT`, `pt-BR`, `cs-CZ`,
-  `nl-NL`, `pl-PL`, `ru-RU`, `uk-UA`, `ja-JP`, `tr-TR`, `zh-CN`
-- Settings → Delivery / cache: plain-language note that switches with Aggregate
-  delivery (`ssr_snapshot` vs `shell_json`)
-- Site language INI parse fixes for the eight new packs (`OTP_MAIL_BODY` single
-  line with literal `\n`); `validate.php` guards against unparsable `.ini` files
-- `site.js`: one fetch redirect retry for all POST tasks on expired session
-  (`Session::checkToken`), matching 1.0.47; no retry on `!ok` / non-JSON
-- Continues 1.1.0 product surface: article stars, guest OTP, optional anonymous
-  voting, soft hosts, themes/templates, admin Tools, top-rated module
+- OTP digit boxes stay horizontal against theme `input { width:100% }` rules
+- Enter in OTP fields no longer submits a parent form (which dropped visitors
+  back to Send after the code email arrived)
+- Pending Verify UI survives re-clicks on stars / guest path choice
+- `verifyOtp` is single-flight (`aria-busy` + disabled Verify through
+  otpVerify and the follow-up vote; Cancel clears busy immediately)
+- During Verify + vote: panel stays open with **Verifying…** and a spinner
+- Continues 1.1.1 surface: 15 languages, Delivery/cache notes, INI hardening,
+  all-POST session redirect retry
 
 ### Requirements
 
@@ -60,7 +58,7 @@ and session recovery on top of the first public **1.1.0** line.
 ### Safe update
 
 Install or update using the full `pkg_devartrating` package only. Safe update
-from **1.1.0** (and late `1.0.x` development builds).
+from **1.1.1** / **1.1.0** (and late `1.0.x` development builds).
 
 ---
 
@@ -78,7 +76,7 @@ No Joomla 3/4/5 or PHP 8.2-and-below compatibility.
 
 1. Download:
 
-   `pkg_devartrating_v1.1.1.zip`
+   `pkg_devartrating_v1.1.2.zip`
 
 2. Open Joomla administrator.
 
@@ -125,7 +123,7 @@ page-cache TTL). Prefer that mode for Cloudflare / Full Page Cache sites.
 
 Latest release:
 
-`pkg_devartrating_v1.1.1.zip`
+`pkg_devartrating_v1.1.2.zip`
 
 GitHub releases:
 
@@ -133,11 +131,11 @@ https://github.com/devartgr/joomla-devart-rating/releases
 
 Direct download:
 
-https://github.com/devartgr/joomla-devart-rating/releases/download/v1.1.1/pkg_devartrating_v1.1.1.zip
+https://github.com/devartgr/joomla-devart-rating/releases/download/v1.1.2/pkg_devartrating_v1.1.2.zip
 
 SHA-256:
 
-`98f1e7e6f7586c5a67b666ce46780112bd3726f6c04cdae483a5bd77ffa247a0`
+`238298ce7cee1282ce2e9d2c25c3137a3519c059c6c7ad15fcee7edc0b37bf2e`
 
 ---
 
