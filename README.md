@@ -1,4 +1,4 @@
-# DevArt Rating for Joomla
+# DevArt Rating
 
 Independent star ratings for Joomla 6 articles (and multi-context DevArt hosts),
 designed for production sites that need guest email OTP, optional anonymous
@@ -6,8 +6,8 @@ article voting, soft host ACL, SSR aggregates, and Cloudflare-friendly behaviour
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.2-orange)
-![License](https://img.shields.io/badge/License-GPLv2%2B-red)
+![Release](https://img.shields.io/badge/Version-1.1.3-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)
 
 ---
 
@@ -30,6 +30,32 @@ Host products stay thin: Rating owns ACL, OTP, storage, and markup.
 The extension targets Joomla 6, PHP 8.3+, Full Page Cache, and Cloudflare.
 It replaces native Joomla article vote (`plg_content_vote` / `#__content_rating`)
 and does not hard-depend on Article Tools or DevArt Comments.
+
+---
+
+## Version 1.1.3
+
+DevArt Rating **1.1.3** moves to GPL-3.0-or-later, points update metadata at the
+renamed GitHub repo `devartgr/devart-rating`, and adds Dashboard GitHub / JED /
+Demo hubs (Support-style).
+
+### Highlights
+
+- SPDX `GPL-3.0-or-later` on manifests, PHP, JS, and asset metadata
+- Full GNU GPL v3 text as `LICENSE.txt` in the repository and installable package
+- Update server / changelog / info URLs use `https://github.com/devartgr/devart-rating`
+- Administrator Dashboard: GitHub, JED, and Demo hubs plus a project support note
+- Continues 1.1.2 OTP UX and 1.1.1 language / cache surface
+
+### Requirements
+
+- Joomla 6.0+
+- PHP 8.3+
+
+### Safe update
+
+Install or update using the full `pkg_devartrating` package only. Safe update
+from **1.1.2** / **1.1.1** / **1.1.0** (and late `1.0.x` development builds).
 
 ---
 
@@ -76,7 +102,7 @@ No Joomla 3/4/5 or PHP 8.2-and-below compatibility.
 
 1. Download:
 
-   `pkg_devartrating_v1.1.2.zip`
+   `pkg_devartrating_v1.1.3.zip`
 
 2. Open Joomla administrator.
 
@@ -123,19 +149,19 @@ page-cache TTL). Prefer that mode for Cloudflare / Full Page Cache sites.
 
 Latest release:
 
-`pkg_devartrating_v1.1.2.zip`
+`pkg_devartrating_v1.1.3.zip`
 
 GitHub releases:
 
-https://github.com/devartgr/joomla-devart-rating/releases
+https://github.com/devartgr/devart-rating/releases
 
 Direct download:
 
-https://github.com/devartgr/joomla-devart-rating/releases/download/v1.1.2/pkg_devartrating_v1.1.2.zip
+https://github.com/devartgr/devart-rating/releases/download/v1.1.3/pkg_devartrating_v1.1.3.zip
 
 SHA-256:
 
-`238298ce7cee1282ce2e9d2c25c3137a3519c059c6c7ad15fcee7edc0b37bf2e`
+`8996b24d25a31969563489ce6fbef5e91d5c43013e80a97c3162eefbfe3090aa`
 
 ---
 
@@ -143,7 +169,7 @@ SHA-256:
 
 Project repository:
 
-https://github.com/devartgr/joomla-devart-rating
+https://github.com/devartgr/devart-rating
 
 Website:
 
@@ -166,7 +192,7 @@ Do not include passwords, private keys, access tokens, or other sensitive inform
 
 ## License
 
-DevArt Rating is released under the GNU General Public License version 2 or later.
+DevArt Rating is released under the GNU General Public License version 3 or later.
 
 See the included license files for complete licensing information.
 
@@ -177,3 +203,6 @@ See the included license files for complete licensing information.
 **Kostas Stathopoulos — DevArt**
 
 Website: https://devart.gr
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.
