@@ -7,6 +7,21 @@ Product change history for this repository.
 - Planned: Settings ID filter mode **include** (inverse of current exclude
   lists) so Rating appears only on selected article / host item IDs
 
+## 1.1.4 — 2026-12-15
+
+### Product
+
+- Stop repeating “Thank you for your rating” on every star click after a vote:
+  client blocks same-score / no-change re-submit; API maps idempotent
+  `unchanged` to already-voted instead of VOTE_SAVED
+- `api.state` / vote / OTP / anonymous unlock: reject array `item_id[]` /
+  `score[]` as scalar defaults instead of TypeError HTTP 500 with path
+  (audit RT-01)
+
+### Packaging
+
+- Empty update SQL marker `1.1.4.sql` (no schema delta)
+
 ## 1.1.3 — 2026-12-13
 
 ### Product

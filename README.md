@@ -6,7 +6,7 @@ article voting, soft host ACL, SSR aggregates, and Cloudflare-friendly behaviour
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.3-orange)
+![Release](https://img.shields.io/badge/Version-1.1.4-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)
 
 ---
@@ -32,6 +32,23 @@ It replaces native Joomla article vote (`plg_content_vote` / `#__content_rating`
 and does not hard-depend on Article Tools or DevArt Comments.
 
 ---
+
+## Version 1.1.4
+
+DevArt Rating **1.1.4** fixes the post-vote star UI so clicking again shows
+already-voted instead of repeating “Thank you for your rating,” and rejects
+array `item_id[]` / `score[]` on public API endpoints without HTTP 500.
+
+### Requirements
+
+- Joomla 6.0+
+- PHP 8.3+
+
+### Safe update
+
+Install or update using the full `pkg_devartrating` package only. Safe update
+from **1.1.3** / **1.1.2** / **1.1.1** / **1.1.0** (and late `1.0.x`
+development builds).
 
 ## Version 1.1.3
 
@@ -102,7 +119,7 @@ No Joomla 3/4/5 or PHP 8.2-and-below compatibility.
 
 1. Download:
 
-   `pkg_devartrating_v1.1.3.zip`
+   `pkg_devartrating_v1.1.4.zip`
 
 2. Open Joomla administrator.
 
@@ -149,7 +166,7 @@ page-cache TTL). Prefer that mode for Cloudflare / Full Page Cache sites.
 
 Latest release:
 
-`pkg_devartrating_v1.1.3.zip`
+`pkg_devartrating_v1.1.4.zip`
 
 GitHub releases:
 
@@ -157,11 +174,11 @@ https://github.com/devartgr/devart-rating/releases
 
 Direct download:
 
-https://github.com/devartgr/devart-rating/releases/download/v1.1.3/pkg_devartrating_v1.1.3.zip
+https://github.com/devartgr/devart-rating/releases/download/v1.1.4/pkg_devartrating_v1.1.4.zip
 
 SHA-256:
 
-`8996b24d25a31969563489ce6fbef5e91d5c43013e80a97c3162eefbfe3090aa`
+`f44e85355f7c505a068667d2f05df9ec647610056ba353adf5399f91857423e8`
 
 ---
 

@@ -3,17 +3,16 @@
     <changelog>
         <element>pkg_devartrating</element>
         <type>package</type>
-        <version>1.1.3</version>
+        <version>1.1.4</version>
         <change>
-            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
-            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
-            <item>GitHub repository renamed to devartgr/devart-rating — update server, changelog, and info URLs updated</item>
-            <item>Administrator Dashboard: GitHub / JED / Demo hubs plus project support note (parity with DevArt Support)</item>
+            <item>Stop repeating “Thank you for your rating” on every star click after a successful vote</item>
+            <item>Idempotent same-score responses map to already-voted instead of a fresh thank-you</item>
+            <item>Reject array item_id[] / score[] on public API endpoints instead of HTTP 500 with path</item>
         </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartrating package only</item>
-            <item>No schema changes — empty update SQL marker 1.1.3.sql</item>
+            <item>No schema changes — empty update SQL marker 1.1.4.sql</item>
         </note>
     </changelog>
 </changelogs>
